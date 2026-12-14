@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="Chapterly Books: static catalog of four real published books." name="description"/><meta content="#f8f5ef" name="theme-color"/><title>Popular Books | Chapterly Books</title><link href="css/styles.css" rel="stylesheet"/><link href="css/stage5.css" rel="stylesheet"/></head><body data-page="catalog"><a class="skip-link" href="#main">Skip to content</a>
+<div class="announcement"><span>Chapterly Store · Live catalog from MySQL · Local class demonstration</span></div>
+<header class="site-header">
+<div class="container nav-inner">
+<a aria-label="Chapterly Books home" class="logo" href="index.html"><span aria-hidden="true" class="logo-mark"><i></i><i></i><i></i></span><span>Chapterly<span class="logo-dot">.</span></span></a>
+<nav aria-label="Main navigation" class="main-nav">
+<a href="index.html">Home</a>
+<a aria-current="page" href="popular.html">Popular Books</a>
+<a href="cart.html">Cart<span id="cart-count"> (0)</span></a><a href="checkout.html">Checkout</a><a href="orders.html">Orders</a><a href="admin.html">Admin (demo)</a><a href="register.html">Register (demo)</a></nav>
+</div>
+</header><main id="main"><section class="catalog-hero"><div class="container"><div class="eyebrow">YOUR NEXT GREAT READ IS HERE</div><h1>Find your next <em>favorite.</em></h1><p>Browse four real books with authors, genres, ISBNs, and example prices. This is a front-end preview; no cart or database is needed.</p><span aria-hidden="true" class="catalog-doodle">✳</span></div></section>
+<section class="section catalog-section"><div class="container"><div class="catalog-static-intro"><p class="eyebrow">THE COLLECTION</p><p>Browse the live SQL catalog, filter by genre, and add products to your demo cart.</p></div>
+<div class="results-bar"><h2>Explore our bookshelf</h2><span id="catalog-count">Four example books shown until database loads</span></div>
+<p class="api-notice" id="api-message" role="status">Four example books are shown below until the MySQL catalog loads.</p><div class="shop-toolbar"><label class="catalog-search-label">Search books<input id="search-books" placeholder="Search title, author, or ISBN" type="search" autocomplete="off"/></label><label>Category <select id="filter-category"><option value="">All categories</option></select></label><label>Sort <select id="sort-books"><option value="id">Product ID</option><option value="title">Title A–Z</option><option value="price">Price: Low to High</option></select></label></div><div class="books-grid catalog-grid" id="catalog-grid">
+<!-- STATIC PRODUCT LIST: Each data-book-id can later map to Books.book_id in SQL. -->
+<article class="book-card" data-book-id="1" id="book-1">
+<div class="cover-button">
+<span class="cover-frame"><img alt="Illustrated cover for The Great Gatsby" height="450" loading="lazy" src="assets/covers/gatsby-fallback.svg" width="300"/></span>
+<span class="book-badge">Literary classic</span>
+</div>
+<div class="book-details">
+<span class="book-category">Fiction</span>
+<h3 class="title-button">The Great Gatsby</h3>
+<p class="book-author">by F. Scott Fitzgerald</p>
+<p class="book-edition">ISBN 9780743273565</p>
+<p class="book-description">In 1920s Long Island, Nick Carraway encounters the mysterious Jay Gatsby and his pursuit of an elusive dream.</p>
+<div class="book-bottom"><strong>$15.99</strong><span class="preview-label">Catalog preview</span></div>
+</div>
+</article>
+<article class="book-card" data-book-id="2" id="book-2">
+<div class="cover-button">
+<span class="cover-frame"><img alt="Illustrated cover for The Hobbit" height="450" loading="lazy" src="assets/covers/hobbit-fallback.svg" width="300"/></span>
+<span class="book-badge">Fantasy favorite</span>
+</div>
+<div class="book-details">
+<span class="book-category">Fantasy</span>
+<h3 class="title-button">The Hobbit</h3>
+<p class="book-author">by J. R. R. Tolkien</p>
+<p class="book-edition">ISBN 9780547928227</p>
+<p class="book-description">Bilbo Baggins leaves his peaceful home and embarks on an unexpected adventure with a company of dwarves.</p>
+<div class="book-bottom"><strong>$17.99</strong><span class="preview-label">Catalog preview</span></div>
+</div>
+</article>
+<article class="book-card" data-book-id="3" id="book-3">
+<div class="cover-button">
+<span class="cover-frame"><img alt="Illustrated cover for And Then There Were None" height="450" loading="lazy" src="assets/covers/christie-fallback.svg" width="300"/></span>
+<span class="book-badge">Mystery classic</span>
+</div>
+<div class="book-details">
+<span class="book-category">Mystery</span>
+<h3 class="title-button">And Then There Were None</h3>
+<p class="book-author">by Agatha Christie</p>
+<p class="book-edition">ISBN 9780062073488</p>
+<p class="book-description">Ten strangers arrive on a remote island, where secrets and suspicion turn a gathering into a mystery.</p>
+<div class="book-bottom"><strong>$10.99</strong><span class="preview-label">Catalog preview</span></div>
+</div>
+</article>
+<article class="book-card" data-book-id="4" id="book-4">
+<div class="cover-button">
+<span class="cover-frame"><img alt="Illustrated cover for Atomic Habits" height="450" loading="lazy" src="assets/covers/atomic-fallback.svg" width="300"/></span>
+<span class="book-badge">Popular nonfiction</span>
+</div>
+<div class="book-details">
+<span class="book-category">Nonfiction</span>
+<h3 class="title-button">Atomic Habits</h3>
+<p class="book-author">by James Clear</p>
+<p class="book-edition">ISBN 9780735211292</p>
+<p class="book-description">A practical guide to building better habits through small improvements and repeatable routines.</p>
+<div class="book-bottom"><strong>$23.99</strong><span class="preview-label">Catalog preview</span></div>
+</div>
+</article>
+</div></div></section></main><footer class="site-footer"><div class="container footer-main"><div><a class="logo" href="index.html"><span aria-hidden="true" class="logo-mark"><i></i><i></i><i></i></span><span>Chapterly<span class="logo-dot">.</span></span></a><p>A little bookstore for big imaginations.<br/>Discover your next favorite story.</p></div><div class="footer-links"><div><strong>Explore</strong><a href="index.html">Home</a><a href="popular.html">Browse books</a><a href="popular.html#book-1">Fiction</a></div><div><strong>About this site</strong><span class="footer-static">Front-end class project</span><span class="footer-static">Demo checkout available</span></div></div></div><div class="container footer-bottom"><span>© 2026 Chapterly Books · Student front-end project</span><span>MySQL integration · Local class demo only</span></div></footer>
+<script defer="True" src="js/shop.js"></script></body></html>

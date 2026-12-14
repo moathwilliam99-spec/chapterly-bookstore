@@ -1,0 +1,50 @@
+/* Additional Styles */
+.main-nav { flex-wrap: wrap; gap: 1.2rem; }
+.api-notice { font-size: .85rem; color: #536a59; margin: 14px 0; min-height: 1.1rem; }
+.page-heading { font-family: Georgia,serif; font-size: clamp(2.3rem,4vw,3.8rem); margin: .7rem 0 1.2rem; }
+.help-text { color: #6e766f; font-size: .91rem; line-height: 1.65; margin: .7rem 0 1.4rem; }
+.shop-toolbar { display: flex; gap: 15px; flex-wrap: wrap; padding: 16px 0 24px; }
+.shop-toolbar label { display:flex; flex-direction:column; gap:6px; font-size:.82rem; font-weight:600; color:#253e32; flex:1; min-width:170px; }
+.shop-toolbar input, .shop-toolbar select, .form-panel input, .form-panel select, .form-panel textarea { width:100%; min-height:42px; border:1px solid #d7d7cf; border-radius:6px; background:#fffdfa; padding:9px 12px; color:#24372d; font:inherit; }
+.shop-toolbar input:focus, .shop-toolbar select:focus, .form-panel input:focus, .form-panel select:focus, .form-panel textarea:focus { outline:2px solid #a4bcb0; }
+.add-cart-button { cursor:pointer; display:block; width:100%; margin-top:12px; font-size:.84rem; }
+.add-cart-button:disabled { opacity:.5; cursor:not-allowed; }
+.stock-label { font-size:.75rem; color:#7b8179; }
+.checkout-columns { display:grid; grid-template-columns:1fr 1fr; gap:26px; align-items:start; }
+.form-panel { background:#fffdf9; padding:28px; border:1px solid #e7e1d7; border-radius:12px; margin:16px 0; }
+.form-panel h2 { font-family:Georgia,serif; margin:0 0 20px; font-size:1.4rem; }
+.form-panel label { display:block; margin:0 0 14px; font-size:.88rem; font-weight:600; }
+.form-panel label input,.form-panel label select,.form-panel label textarea { display:block; margin-top:6px; font-weight:400; }
+.form-panel .button { cursor:pointer; margin-top:6px; }
+.form-panel button:disabled { opacity:.5; cursor:wait; }
+.checkout-line { padding:12px 0; border-bottom:1px solid #ebe4d8; font-size:.9rem; }
+.summary-bar { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:20px 0; border-top:1px solid #dedbd4; margin-top:18px; flex-wrap:wrap; }
+.cart-list { border-top:1px solid #ddd9d0; margin-top:20px; }
+.cart-row { display:grid; grid-template-columns:minmax(180px,1fr) 80px 100px auto; gap:18px; padding:20px 6px; border-bottom:1px solid #ddd9d0; align-items:center; }
+.qty-input { width:70px; border:1px solid #d0d0c9; border-radius:4px; padding:7px; }
+.button-outline { border:1px solid #243d30; background:transparent; color:#243d30; border-radius:6px; }
+.order-list { display:grid; grid-template-columns: repeat(auto-fit, minmax(280px,1fr)); gap:18px; margin-top:14px; }
+.order-list .form-panel { margin:0; }
+.admin-layout { display:grid; grid-template-columns: minmax(300px,380px) minmax(0,1fr); gap:28px; align-items:start; }
+.form-split { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+.form-actions { display:flex; flex-wrap:wrap; gap:10px; }
+.table-scroll { overflow-x:auto; }
+.admin-table { width:100%; border-collapse:collapse; min-width:520px; }
+.admin-table th { background:#f2efe9; text-align:left; }
+.admin-table td, .admin-table th { padding:12px 8px; border-bottom:1px solid #ebe7de; font-size:.83rem; }
+.admin-table td:nth-child(2) { font-weight:600; }
+.table-action { cursor:pointer; border:1px solid #c4d2c8; color:#244338; background:#eff5ef; padding:5px 8px; border-radius:5px; }
+.danger-action { color:#8b302c; background:#faf2f0; border-color:#efd6d3; }
+@media(max-width:860px) { .checkout-columns,.admin-layout{grid-template-columns:1fr;} }
+@media(max-width:600px) { .cart-row{grid-template-columns:1fr 75px;gap:8px;} .cart-row .button{max-width:115px;} .form-panel{padding:18px;} }
+.narrow-container { max-width:650px; margin-left:auto; margin-right:auto; }
+
+/* Beginner-friendly book search additions. */
+.home-book-search { margin: 24px 0 0; max-width: 520px; }
+.home-book-search label { display: block; margin-bottom: 8px; color: #334e3e; font-weight: 600; font-size: .88rem; }
+.home-search-row { display: flex; gap: 8px; align-items: stretch; }
+.home-search-row input { background: #fffdfa; color: #233d30; border: 1px solid #d7d7cf; border-radius: 6px; padding: 11px 13px; font: inherit; min-width: 0; flex: 1; }
+.home-search-row input:focus-visible { outline: 2px solid #a4bcb0; }
+.home-search-row button { cursor: pointer; white-space: nowrap; }
+.shop-toolbar .catalog-search-label { flex: 2; min-width: min(100%, 260px); }
+@media (max-width: 520px) { .home-search-row { flex-direction: column; } .home-search-row button { width: 100%; } }

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="Chapterly Books: browse four real books in a static HTML and CSS catalog." name="description"/><meta content="#f8f5ef" name="theme-color"/><title>Home | Chapterly Books</title><link href="css/styles.css" rel="stylesheet"/><link href="css/stage5.css" rel="stylesheet"/></head><body data-page="home"><a class="skip-link" href="#main">Skip to content</a>
+<div class="announcement"><span>Chapterly Store · Live catalog from MySQL · Local class demonstration</span></div>
+<header class="site-header">
+<div class="container nav-inner">
+<a aria-label="Chapterly Books home" class="logo" href="index.html"><span aria-hidden="true" class="logo-mark"><i></i><i></i><i></i></span><span>Chapterly<span class="logo-dot">.</span></span></a>
+<nav aria-label="Main navigation" class="main-nav">
+<a aria-current="page" href="index.html">Home</a>
+<a href="popular.html">Popular Books</a>
+<a href="cart.html">Cart<span id="cart-count"> (0)</span></a><a href="checkout.html">Checkout</a><a href="orders.html">Orders</a><a href="admin.html">Admin (demo)</a><a href="register.html">Register (demo)</a></nav>
+</div>
+</header><main id="main">
+<section class="hero"><div class="container hero-grid"><div class="hero-copy"><div class="eyebrow"><span aria-hidden="true" class="mini-star">✦</span> WELCOME TO Chapterly BOOKS</div><h1>Stories worth <em>staying up</em> for.</h1><p>A thoughtfully curated corner of the internet for page-turners, daydreamers, and anyone looking for their next favorite book.</p><div class="hero-actions"><a class="button button-dark" href="popular.html">Explore the collection <span aria-hidden="true">↗</span></a><a class="text-link" href="#featured">See reader favorites <span aria-hidden="true">↓</span></a></div><form class="home-book-search" action="popular.html" method="get">
+<label for="home-book-search">Looking for a particular book?</label>
+<div class="home-search-row"><input id="home-book-search" type="search" name="search" placeholder="Search by title, author, or ISBN" autocomplete="off" required/><button class="button button-dark" type="submit">Search books <span aria-hidden="true">↗</span></button></div>
+</form><div class="hero-social-proof"><div aria-hidden="true" class="avatar-stack"><span>J</span><span>A</span><span>M</span><span>K</span></div><div><span aria-hidden="true" class="star-line">✦ ✦ ✦ ✦</span><p>Stories for every kind of reader</p></div></div></div><div aria-label="Three featured book covers" class="hero-art"><div class="hero-backdrop"></div><span aria-hidden="true" class="hero-sparkle sparkle-a">✳</span><span aria-hidden="true" class="hero-sparkle sparkle-b">✦</span><img alt="Cover of The Hobbit" class="hero-book hero-book-left" src="assets/covers/hobbit-fallback.svg"/><img alt="Cover of The Great Gatsby" class="hero-book hero-book-middle" src="assets/covers/gatsby-fallback.svg"/><img alt="Cover of Atomic Habits" class="hero-book hero-book-right" src="assets/covers/atomic-fallback.svg"/><div class="floating-label"><span aria-hidden="true" class="floating-icon">♡</span><span><strong>Find your next</strong><small>favorite read</small></span></div><div class="hero-art-caption">A new chapter awaits <span aria-hidden="true">↗</span></div></div></div></section>
+<section class="benefits-strip"><div class="container benefits-grid"><div><span aria-hidden="true">✦</span><p>Handpicked favorites</p></div><div><span aria-hidden="true">♡</span><p>Made for book lovers</p></div><div><span aria-hidden="true">☼</span><p>Books for every mood</p></div></div></section>
+<section class="section" id="featured"><div class="container"><div class="section-top"><div><div class="eyebrow">THE BOOKSHELF EDIT</div><h2>Currently <em>unputdownable.</em></h2><p>Featured books, now connected to your SQL product list. Demo prices only.</p></div><a class="view-all" href="popular.html">View all books <span aria-hidden="true">↗</span></a></div><p class="api-notice" id="api-message" role="status">Four example books are shown below until the MySQL catalog loads.</p><div class="books-grid featured-grid" id="featured-grid"><!-- STATIC PRODUCT LIST: Each data-book-id can later map to Books.book_id in SQL. -->
+<article class="book-card" data-book-id="1" id="book-1">
+<div class="cover-button">
+<span class="cover-frame"><img alt="Illustrated cover for The Great Gatsby" height="450" loading="lazy" src="assets/covers/gatsby-fallback.svg" width="300"/></span>
+<span class="book-badge">Literary classic</span>
+</div>
+<div class="book-details">
+<span class="book-category">Fiction</span>
+<h3 class="title-button">The Great Gatsby</h3>
+<p class="book-author">by F. Scott Fitzgerald</p>
+<p class="book-edition">ISBN 9780743273565</p>
+<div class="book-bottom"><strong>$15.99</strong><span class="preview-label">Catalog preview</span></div>
+</div>
+</article>
+<article class="book-card" data-book-id="2" id="book-2">
+<div class="cover-button">
+<span class="cover-frame"><img alt="Illustrated cover for The Hobbit" height="450" loading="lazy" src="assets/covers/hobbit-fallback.svg" width="300"/></span>
+<span class="book-badge">Fantasy favorite</span>
+</div>
+<div class="book-details">
+<span class="book-category">Fantasy</span>
+<h3 class="title-button">The Hobbit</h3>
+<p class="book-author">by J. R. R. Tolkien</p>
+<p class="book-edition">ISBN 9780547928227</p>
+<div class="book-bottom"><strong>$17.99</strong><span class="preview-label">Catalog preview</span></div>
+</div>
+</article>
+<article class="book-card" data-book-id="3" id="book-3">
+<div class="cover-button">
+<span class="cover-frame"><img alt="Illustrated cover for And Then There Were None" height="450" loading="lazy" src="assets/covers/christie-fallback.svg" width="300"/></span>
+<span class="book-badge">Mystery classic</span>
+</div>
+<div class="book-details">
+<span class="book-category">Mystery</span>
+<h3 class="title-button">And Then There Were None</h3>
+<p class="book-author">by Agatha Christie</p>
+<p class="book-edition">ISBN 9780062073488</p>
+<div class="book-bottom"><strong>$10.99</strong><span class="preview-label">Catalog preview</span></div>
+</div>
+</article>
+<article class="book-card" data-book-id="4" id="book-4">
+<div class="cover-button">
+<span class="cover-frame"><img alt="Illustrated cover for Atomic Habits" height="450" loading="lazy" src="assets/covers/atomic-fallback.svg" width="300"/></span>
+<span class="book-badge">Popular nonfiction</span>
+</div>
+<div class="book-details">
+<span class="book-category">Nonfiction</span>
+<h3 class="title-button">Atomic Habits</h3>
+<p class="book-author">by James Clear</p>
+<p class="book-edition">ISBN 9780735211292</p>
+<div class="book-bottom"><strong>$23.99</strong><span class="preview-label">Catalog preview</span></div>
+</div>
+</article></div></div></section>
+<section class="genre-section section"><div class="container"><div class="section-top"><div><div class="eyebrow">A LITTLE SOMETHING FOR EVERYONE</div><h2>Pick your <em>kind of story.</em></h2></div></div><div class="genres-grid"><a class="genre-tile genre-fiction" href="popular.html?category=Fiction"><span aria-hidden="true" class="genre-icon">✎</span><span>Fiction</span><span aria-hidden="true">↗</span></a><a class="genre-tile genre-fantasy" href="popular.html?category=Fantasy"><span aria-hidden="true" class="genre-icon">✧</span><span>Fantasy</span><span aria-hidden="true">↗</span></a><a class="genre-tile genre-mystery" href="popular.html?category=Mystery"><span aria-hidden="true" class="genre-icon">◈</span><span>Mystery</span><span aria-hidden="true">↗</span></a><a class="genre-tile genre-nonfiction" href="popular.html?category=Nonfiction"><span aria-hidden="true" class="genre-icon">✺</span><span>Nonfiction</span><span aria-hidden="true">↗</span></a></div></div></section>
+<section class="container"><div class="final-promo"><div><div class="eyebrow">MAKE ROOM ON YOUR SHELF</div><h2>One more chapter<br/><em>starts right here.</em></h2><p>Explore fresh finds and longtime favorites, all in one cozy place.</p><a class="button button-light" href="popular.html">Browse all books <span aria-hidden="true">↗</span></a></div><div aria-hidden="true" class="promo-art"><span class="promo-orbit"></span><img alt="" src="assets/covers/christie-fallback.svg"/><img alt="" src="assets/covers/atomic-fallback.svg"/></div></div></section>
+</main><footer class="site-footer"><div class="container footer-main"><div><a class="logo" href="index.html"><span aria-hidden="true" class="logo-mark"><i></i><i></i><i></i></span><span>Chapterly<span class="logo-dot">.</span></span></a><p>A little bookstore for big imaginations.<br/>Discover your next favorite story.</p></div><div class="footer-links"><div><strong>Explore</strong><a href="index.html">Home</a><a href="popular.html">Browse books</a><a href="popular.html?category=Fiction">Fiction</a></div><div><strong>About this site</strong><span class="footer-static">Front-end class project</span><span class="footer-static">Demo checkout available</span></div></div></div><div class="container footer-bottom"><span>© 2026 Chapterly Books · Student front-end project</span><span>MySQL integration · Local class demo only</span></div></footer>
+<script defer="True" src="js/shop.js"></script></body></html>

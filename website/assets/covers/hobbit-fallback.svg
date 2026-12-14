@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450" role="img" aria-label="Placeholder cover for The Hobbit">
+  <rect width="300" height="450" fill="#425842"/>
+  <rect x="17" y="17" width="266" height="416" fill="none" stroke="#d3bc83" stroke-width="2" opacity=".75"/>
+  <path d="M50 88Q150 10 250 88M50 367Q150 426 250 367" fill="none" stroke="#d3bc83" stroke-width="2" opacity=".6"/>
+  <text x="150" y="62" text-anchor="middle" fill="#d3bc83" font-family="Georgia,serif" font-size="13" letter-spacing="3">CHAPTERLY EDITION</text>
+  <text x="150" y="206" text-anchor="middle" fill="#d3bc83" font-family="Georgia, serif" font-size="31" font-weight="bold">THE</text><text x="150" y="258" text-anchor="middle" fill="#d3bc83" font-family="Georgia, serif" font-size="31" font-weight="bold">HOBBIT</text>
+  <text x="150" y="348" text-anchor="middle" fill="#d3bc83" font-family="Georgia, serif" font-size="16">J. R. R. Tolkien</text>
+  <text x="150" y="394" text-anchor="middle" fill="#d3bc83" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">A CHAPTERLY SELECTION</text>
+</svg>
